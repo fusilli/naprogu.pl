@@ -4,10 +4,11 @@ date: 2026-12-08T12:34:24.712Z
 seo: Garść przemyśleń na przesilenie zimowe. O tworzeniu światów, własnych i
   cudzych granicach oraz o zaufaniu do odpoczynku i wycofania się, żeby złapać
   szerszą perspektywę.
-foto: pajak_post.jpg
-opis_foto: Na zdjęciu znajduje się widziany od dołu, podwieszony na drewnianym
-  suficie pająk obrzędowy. Słomiane bryły połączone są w dużą przestrzenną
-  konstrukcję, do której doczepione są brązowe i czerwone koronkowe koła.
+foto: pajak_2.jpg
+opis_foto: Na zdjęciu znajduje się widziany częściowo z dołu a częściowo z
+  profilu, podwieszony na drewnianym suficie pająk obrzędowy. Słomiane bryły
+  połączone są w dużą przestrzenną konstrukcję, do której dołączone są także
+  zrobione ze słomy gwiazdki i ptaszki.
 info_o_foto: Monika Stasiak
 tags:
   - rytuałyprzejścia
